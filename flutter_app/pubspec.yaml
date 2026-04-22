@@ -1,0 +1,56 @@
+name: flutter_app
+description: "A new Flutter project (upgraded with animated backgrounds)."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Networking & JSON
+  http: ^1.6.0
+
+  # Lottie animations
+  lottie: ^2.2.0
+
+  # Fonts
+  google_fonts: ^6.0.0
+
+  # Local storage for preferences & simple caching
+  shared_preferences: ^2.1.0
+
+  # Date formatting
+  intl: ^0.18.0
+
+  # SVG support
+  flutter_svg: ^2.0.0
+
+  # Animation helpers
+  simple_animations: ^3.1.1
+  animations: ^2.0.11
+
+  # 📍 Location (AUTO WEATHER)
+  geolocator: ^10.1.0
+  permission_handler: ^11.3.0
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/lottie/clear_day.json
+    - assets/lottie/clear_night.json
+    - assets/lottie/cloud.json
+    - assets/lottie/rainy_day.json
+    - assets/lottie/thunder_night.json
+    - assets/lottie/snow_day.json
+    - assets/lottie/mist.json
